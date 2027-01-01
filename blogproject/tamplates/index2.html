@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my result card</title>
+    <style>
+      
+    </style>
+</head>
+<body>
+    <table border="2">
+        <tr>
+        <th>subject</th>
+        <th>Max</th>
+        <th>ssc-1</th>
+        <th>ssc-2/th>
+        <th>total</th>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>150</td>
+            <td>60</td>
+            <td>60</td>
+            <td>120</td>
+             <tr><td>English</td>
+                <td>150</td>
+                <td>60</td>
+                <td>60</td>
+                <td>120</td>
+            </tr>
+  <tr>
+    <td>Urdu</td>
+    <td>150</td>
+    <td>60</td>
+    <td>60</td>
+    <td>120</td>
+</tr>
+  <tr>
+    <td>Islamiyat</td>
+    <td>100</td>
+    <td>40</td>
+    <td>40</td>
+    <td>80</td>
+</tr>
+  <tr>
+    <td>Pak Studies</td>
+    <td>100</td>
+    <td>40</td>
+    <td>40</td>
+    <td>80</td>
+</tr>
+  <tr>
+    <td>Mathematics</td>
+    <td>150</td>
+    <td>68</td>
+    <td>68</td>
+    <td>136</td>
+</tr>
+  <tr>
+    <td>Physics</td>
+    <td>150</td>
+    <td>50</td>
+    <td>68</td>
+    <td>118</td>
+</tr>
+  <tr>
+    <td>Chemistry</td>
+    <td>150</td>
+    <td>41</td>
+    <td>57</td>
+    <td>98</td>
+</tr>
+  <tr>
+    <td>Biology</td>
+    <td>150</td><td>47</td><td>64</td><td>111</td></tr>
+  <tr><th>Grand Total</th><th>1100</th><th></th><th></th><th>863</th></tr>
+        </tr>
+    </table>
+   <div>
+    {% if student.percentage >= 90 %}
+        <h2>Grade A</h2>
+    {% elif student.percentage >= 80 %}
+        <h2>Grade B</h2>
+    {% elif student.percentage >= 70 %}
+        <h2>Grade C</h2>
+    {% else %}
+        <h2>Fail</h2>
+    {% endif %}
+</div>
+  
+    
+</body>
+</html>

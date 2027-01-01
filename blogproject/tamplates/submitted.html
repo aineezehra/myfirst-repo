@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submitted Information</title>
+    <link rel="stylesheet" href="{% static 'mycss/form.css' %}">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Submitted!</h1>
+        <p><strong>Name:</strong> {{ student.name }}</p>
+        <p><strong>Email:</strong> {{ student.email }}</p>
+        <p><strong>Registration No:</strong> {{ student.reg_no }}</p>
+        <p><strong>Program:</strong> {{ student.program }}</p>
+        <p><strong>Message:</strong> {{ student.message }}</p>
+        <p><a href="/form/">Fill the form again</a></p>
+    </div>
+</body>
+</html>

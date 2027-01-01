@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #064e3b, #6ee7b7);
+    min-height: 100vh;
+    color: #333;
+}
+
+.navbar {
+    background: #064e3b;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #a7f3d0;
+}
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.about-card {
+    max-width: 750px;
+    background: white;
+    padding: 45px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.about-card h1 {
+    color: #047857;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about-card h2 {
+    color: #065f46;
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    color: #047857;
+    margin: 25px 0 15px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #d1fae5;
+    color: #065f46;
+    padding: 10px 18px;
+    margin: 6px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #047857;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #064e3b;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+}

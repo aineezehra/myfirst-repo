@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #0b5340, #6ee7b7);
+            min-height: 100vh;
+        }
+        nav {
+            background: #064e3b;
+            padding: 20px 40px;
+            text-align: right;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+        .card {
+            background: white;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+        }
+        h1, h3 { color: #047857; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+    </nav>
+
+    <div class="card">
+        <h1>My name is {{ name }}</h1>
+        <p><strong>Department:</strong> {{ department }}</p>
+        <p><strong>University:</strong> {{ uni }}</p>
+
+        <h3>My Skills</h3>
+        {% for n in lan %}
+            <p>{{ n }}</p>
+        {% endfor %}
+    </div>
+
+</body>
+</html>

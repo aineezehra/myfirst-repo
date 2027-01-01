@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="{% static 'mycss/contact.css' %}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>My Portfolio</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About Us</a>
+            <a href="/contact/">Contact Us</a>
+        </div>
+    </nav>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+
+            <h1>Contact Us</h1>
+            <p class="subtitle">Feel free to contact me anytime!</p>
+
+            <div class="contact-info">
+                <p><strong>Name:</strong> Ainee Zehra</p>
+                <p><strong>Program:</strong> Software Engineering</p>
+                <p><strong>Email:</strong> ainee@example.com</p>
+                <p><strong>University:</strong> KIU</p>
+            </div>
+
+            <form method="POST" action="/contact/">
+                {% csrf_token %}
+
+                <label>Your Name</label>
+                <input type="text" name="name" placeholder="Enter your name" required>
+
+                <label>Your Email</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+
+                <label>Subject</label>
+                <input type="text" name="subject" placeholder="Enter subject" required>
+
+                <label>Your Message</label>
+                <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+            <div>
+                <h2>{{name}}</h2>
+                <h2>{{email}}</h2>
+                <h2>{{subject}}</h2>
+                <h2>{{message}}</h2>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

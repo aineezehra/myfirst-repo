@@ -1,0 +1,51 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Contact Form</title>
+
+    <link rel="stylesheet" href="{% static 'mycss/form.css' %}">
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Student Form</h1>
+        <p class="subtitle">Please fill out your information below</p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <label>Student Name</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+            <label>Registration Number</label>
+            <input type="text" name="reg_no" placeholder="Enter registration number" required>
+
+            <label>Program</label>
+            <select name="program" required>
+                <option value="">Select Program</option>
+                <option value="Software Engineering">Software Engineering</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="IT">Information Technology</option>
+            </select>
+
+            <label>Message</label>
+            <textarea name="message" rows="4" placeholder="Write your message here"></textarea>
+
+            <button type="submit">Submit Form</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
