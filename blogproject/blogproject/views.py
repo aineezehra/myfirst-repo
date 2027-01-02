@@ -94,3 +94,5 @@ def home(request):
         "lan": ["html", "css", "js"],
     }
     return render(request, "index.html", info)
+def newpage(request):
+    return render(request, 'newpage.html')
