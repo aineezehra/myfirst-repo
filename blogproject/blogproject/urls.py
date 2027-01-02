@@ -28,6 +28,8 @@ urlpatterns = [
     path('contact-result/', views.contact_result),
     path('submitted/', views.submitted),
     path('', views.profile),
+    path('newpage/', views.newpage, name='newpage')
+
 ]
 
 
